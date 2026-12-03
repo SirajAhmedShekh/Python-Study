@@ -117,16 +117,30 @@ tup = (50, 20, 80, 70, 30)
 
 # print(movies)
 
-# Q 2. WAP to palindrome.
+# Q 2. WAP to check if a list contains a palindrome of elements.
 
-list1 = [1, 2, 4]
-copy_list = list1.copy()
-copy_list.reverse()
-# print(list1)
-# print(copy_list)
-if(list1 == copy_list):
-    print("is palindrome")
-else:
-    print("is not palindrome")
+# list1 = [1, 2, 1]
+# copy_list = list1.copy()
+# copy_list.reverse()
+#  print(list1)
+#  print(copy_list)
+# if(list1 == copy_list):
+#     print("is palindrome")
+# else:
+#     print("is not palindrome")
+
+# Q 3. WAP to count the number of students with the "A" grade in the following tuple.
+
+# grade = ("C", "D", "A", "A", "B", "A" )
+
+# print(grade.count("A"))
+
+# Q 4. Store the above values in a list & sort them from "A" to "D"
+
+# list = ["C", "D", "A", "A", "B", "A" ]
+
+# list.sort()
+# print(list)
+
 
 
