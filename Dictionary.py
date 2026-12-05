@@ -35,5 +35,5 @@ print("🚀 ~ info:", info)
 
 good morning
 try not
-try 
+ 
 try again
