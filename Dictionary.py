@@ -33,7 +33,4 @@ print("🚀 ~ info:", info)
 # print(info["is_adult"])
 # print(info["topics"])
 
-good morning
-try not
- 
-try again
+
