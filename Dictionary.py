@@ -33,5 +33,5 @@ print("🚀 ~ info:", info)
 # print(info["is_adult"])
 # print(info["topics"])
 
-
+git push
 print (typing)
