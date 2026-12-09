@@ -34,4 +34,3 @@ print("🚀 ~ info:", info)
 # print(info["topics"])
 
 git push
-print (typing)
